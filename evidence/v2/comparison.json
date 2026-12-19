@@ -1,0 +1,609 @@
+{
+  "status": "PASS",
+  "scope": "same synthetic input, local SQLite; no people, network or ERP timing",
+  "environment": {
+    "python": "3.12.16",
+    "os": "Linux",
+    "cpu_count_visible": 9,
+    "disk_free_mib": 18861.4,
+    "minimum_disk_mib": 64,
+    "network_required": false,
+    "cost": "no paid services",
+    "host_available_ram_mib": 9039.0,
+    "status": "READY"
+  },
+  "trials": 3,
+  "baseline_sha256": "5dcf2a84682f03c57d6ba064d3a449fa99622efc2ff0415c63ca556167debbe1",
+  "candidate_sha256": "14128fc5bfb7cd19febef1a3d875d6a9ca0cbda85b62e5ae9a4bf31ef7bf64e0",
+  "samples": [
+    {
+      "source_rows": 10,
+      "history_rows": 20,
+      "new_rows": 7,
+      "input_sha256": {
+        "history.csv": "58bcbade7033a62ffe22c40bfcc9fd3353807f92e4f5326002b197e97e0d4e3b",
+        "source.csv": "3c449b80d9d5fa75fd1c8f0db5333b935bb401a23ee78e6f93cfd42171e93f71"
+      },
+      "results": {
+        "before": [
+          {
+            "status": "PASS",
+            "initialization": {
+              "wall_seconds": 0.004788232,
+              "cpu_seconds": 0.004788244
+            },
+            "prepare": {
+              "wall_seconds": 0.001006838,
+              "cpu_seconds": 0.001007025
+            },
+            "simulated_approve": {
+              "wall_seconds": 0.001050796,
+              "cpu_seconds": 0.00105197
+            },
+            "execute": {
+              "wall_seconds": 0.008758834,
+              "cpu_seconds": 0.0087606
+            },
+            "measured_phase_wall_seconds": 0.010816468,
+            "new_transactions_per_execution_second": 799.1931346112964,
+            "ledger_rows": 27,
+            "new_transactions": 7,
+            "approval_events": 1,
+            "checkpoint_events": 7,
+            "replay_unchanged": true,
+            "unapproved_rejected": true,
+            "human_seconds": null,
+            "human_approval_time": null
+          },
+          {
+            "status": "PASS",
+            "initialization": {
+              "wall_seconds": 0.000930696,
+              "cpu_seconds": 0.000931482
+            },
+            "prepare": {
+              "wall_seconds": 0.000915471,
+              "cpu_seconds": 0.000917095
+            },
+            "simulated_approve": {
+              "wall_seconds": 0.000456101,
+              "cpu_seconds": 0.000456902
+            },
+            "execute": {
+              "wall_seconds": 0.009525139,
+              "cpu_seconds": 0.009527406
+            },
+            "measured_phase_wall_seconds": 0.010896711,
+            "new_transactions_per_execution_second": 734.8974119957725,
+            "ledger_rows": 27,
+            "new_transactions": 7,
+            "approval_events": 1,
+            "checkpoint_events": 7,
+            "replay_unchanged": true,
+            "unapproved_rejected": true,
+            "human_seconds": null,
+            "human_approval_time": null
+          },
+          {
+            "status": "PASS",
+            "initialization": {
+              "wall_seconds": 0.001948417,
+              "cpu_seconds": 0.001892779
+            },
+            "prepare": {
+              "wall_seconds": 0.001225622,
+              "cpu_seconds": 0.001227313
+            },
+            "simulated_approve": {
+              "wall_seconds": 0.001525471,
+              "cpu_seconds": 0.001527706
+            },
+            "execute": {
+              "wall_seconds": 0.007828794,
+              "cpu_seconds": 0.00782244
+            },
+            "measured_phase_wall_seconds": 0.010579887,
+            "new_transactions_per_execution_second": 894.1351630915311,
+            "ledger_rows": 27,
+            "new_transactions": 7,
+            "approval_events": 1,
+            "checkpoint_events": 7,
+            "replay_unchanged": true,
+            "unapproved_rejected": true,
+            "human_seconds": null,
+            "human_approval_time": null
+          }
+        ],
+        "after": [
+          {
+            "status": "PASS",
+            "initialization": {
+              "wall_seconds": 0.002727731,
+              "cpu_seconds": 0.002728889
+            },
+            "prepare": {
+              "wall_seconds": 0.00102508,
+              "cpu_seconds": 0.001026542
+            },
+            "simulated_approve": {
+              "wall_seconds": 0.001201625,
+              "cpu_seconds": 0.001203004
+            },
+            "execute": {
+              "wall_seconds": 0.001801979,
+              "cpu_seconds": 0.001803931
+            },
+            "measured_phase_wall_seconds": 0.004028684,
+            "new_transactions_per_execution_second": 3884.617967246011,
+            "ledger_rows": 27,
+            "new_transactions": 7,
+            "approval_events": 1,
+            "checkpoint_events": 7,
+            "replay_unchanged": true,
+            "unapproved_rejected": true,
+            "human_seconds": null,
+            "human_approval_time": null
+          },
+          {
+            "status": "PASS",
+            "initialization": {
+              "wall_seconds": 0.001306853,
+              "cpu_seconds": 0.001307674
+            },
+            "prepare": {
+              "wall_seconds": 0.001069805,
+              "cpu_seconds": 0.001070526
+            },
+            "simulated_approve": {
+              "wall_seconds": 0.000594469,
+              "cpu_seconds": 0.000595402
+            },
+            "execute": {
+              "wall_seconds": 0.001440528,
+              "cpu_seconds": 0.00144261
+            },
+            "measured_phase_wall_seconds": 0.0031048020000000003,
+            "new_transactions_per_execution_second": 4859.329357013539,
+            "ledger_rows": 27,
+            "new_transactions": 7,
+            "approval_events": 1,
+            "checkpoint_events": 7,
+            "replay_unchanged": true,
+            "unapproved_rejected": true,
+            "human_seconds": null,
+            "human_approval_time": null
+          },
+          {
+            "status": "PASS",
+            "initialization": {
+              "wall_seconds": 0.001790123,
+              "cpu_seconds": 0.001791313
+            },
+            "prepare": {
+              "wall_seconds": 0.001254623,
+              "cpu_seconds": 0.001256299
+            },
+            "simulated_approve": {
+              "wall_seconds": 0.001074429,
+              "cpu_seconds": 0.001075634
+            },
+            "execute": {
+              "wall_seconds": 0.001432806,
+              "cpu_seconds": 0.001434785
+            },
+            "measured_phase_wall_seconds": 0.003761858,
+            "new_transactions_per_execution_second": 4885.518346517253,
+            "ledger_rows": 27,
+            "new_transactions": 7,
+            "approval_events": 1,
+            "checkpoint_events": 7,
+            "replay_unchanged": true,
+            "unapproved_rejected": true,
+            "human_seconds": null,
+            "human_approval_time": null
+          }
+        ]
+      },
+      "median_execute_seconds": {
+        "before": 0.008758834,
+        "after": 0.001440528
+      },
+      "elapsed_ratio": 6.080294169915476,
+      "status": "PASS"
+    },
+    {
+      "source_rows": 100,
+      "history_rows": 200,
+      "new_rows": 70,
+      "input_sha256": {
+        "history.csv": "22e23aafaf9d7139ba9cf5499700a29f0fcc6f9680fc2909ddaff9a889efa20d",
+        "source.csv": "3955dca95337437db6e58a95ef77236485860a234e4e8e1445b59e56cc70d420"
+      },
+      "results": {
+        "before": [
+          {
+            "status": "PASS",
+            "initialization": {
+              "wall_seconds": 0.003544795,
+              "cpu_seconds": 0.003546378
+            },
+            "prepare": {
+              "wall_seconds": 0.00270733,
+              "cpu_seconds": 0.002696891
+            },
+            "simulated_approve": {
+              "wall_seconds": 0.001398015,
+              "cpu_seconds": 0.001398622
+            },
+            "execute": {
+              "wall_seconds": 0.172604092,
+              "cpu_seconds": 0.172349435
+            },
+            "measured_phase_wall_seconds": 0.176709437,
+            "new_transactions_per_execution_second": 405.5523782136058,
+            "ledger_rows": 270,
+            "new_transactions": 70,
+            "approval_events": 1,
+            "checkpoint_events": 70,
+            "replay_unchanged": true,
+            "unapproved_rejected": true,
+            "human_seconds": null,
+            "human_approval_time": null
+          },
+          {
+            "status": "PASS",
+            "initialization": {
+              "wall_seconds": 0.002178583,
+              "cpu_seconds": 0.002157795
+            },
+            "prepare": {
+              "wall_seconds": 0.002148737,
+              "cpu_seconds": 0.002150255
+            },
+            "simulated_approve": {
+              "wall_seconds": 0.00119863,
+              "cpu_seconds": 0.001199287
+            },
+            "execute": {
+              "wall_seconds": 0.170443083,
+              "cpu_seconds": 0.170233996
+            },
+            "measured_phase_wall_seconds": 0.17379044999999999,
+            "new_transactions_per_execution_second": 410.69428437879174,
+            "ledger_rows": 270,
+            "new_transactions": 70,
+            "approval_events": 1,
+            "checkpoint_events": 70,
+            "replay_unchanged": true,
+            "unapproved_rejected": true,
+            "human_seconds": null,
+            "human_approval_time": null
+          },
+          {
+            "status": "PASS",
+            "initialization": {
+              "wall_seconds": 0.001838223,
+              "cpu_seconds": 0.001838977
+            },
+            "prepare": {
+              "wall_seconds": 0.002655255,
+              "cpu_seconds": 0.002657482
+            },
+            "simulated_approve": {
+              "wall_seconds": 0.001153919,
+              "cpu_seconds": 0.001155015
+            },
+            "execute": {
+              "wall_seconds": 0.164951429,
+              "cpu_seconds": 0.16470388
+            },
+            "measured_phase_wall_seconds": 0.168760603,
+            "new_transactions_per_execution_second": 424.36734512921373,
+            "ledger_rows": 270,
+            "new_transactions": 70,
+            "approval_events": 1,
+            "checkpoint_events": 70,
+            "replay_unchanged": true,
+            "unapproved_rejected": true,
+            "human_seconds": null,
+            "human_approval_time": null
+          }
+        ],
+        "after": [
+          {
+            "status": "PASS",
+            "initialization": {
+              "wall_seconds": 0.002231294,
+              "cpu_seconds": 0.002231988
+            },
+            "prepare": {
+              "wall_seconds": 0.002759759,
+              "cpu_seconds": 0.002761074
+            },
+            "simulated_approve": {
+              "wall_seconds": 0.001541,
+              "cpu_seconds": 0.00154148
+            },
+            "execute": {
+              "wall_seconds": 0.009274774,
+              "cpu_seconds": 0.009277065
+            },
+            "measured_phase_wall_seconds": 0.013575532999999999,
+            "new_transactions_per_execution_second": 7547.353714494822,
+            "ledger_rows": 270,
+            "new_transactions": 70,
+            "approval_events": 1,
+            "checkpoint_events": 70,
+            "replay_unchanged": true,
+            "unapproved_rejected": true,
+            "human_seconds": null,
+            "human_approval_time": null
+          },
+          {
+            "status": "PASS",
+            "initialization": {
+              "wall_seconds": 0.002283354,
+              "cpu_seconds": 0.002506584
+            },
+            "prepare": {
+              "wall_seconds": 0.002585386,
+              "cpu_seconds": 0.002586703
+            },
+            "simulated_approve": {
+              "wall_seconds": 0.001802655,
+              "cpu_seconds": 0.001751845
+            },
+            "execute": {
+              "wall_seconds": 0.008994902,
+              "cpu_seconds": 0.008996922
+            },
+            "measured_phase_wall_seconds": 0.013382943000000001,
+            "new_transactions_per_execution_second": 7782.185953776928,
+            "ledger_rows": 270,
+            "new_transactions": 70,
+            "approval_events": 1,
+            "checkpoint_events": 70,
+            "replay_unchanged": true,
+            "unapproved_rejected": true,
+            "human_seconds": null,
+            "human_approval_time": null
+          },
+          {
+            "status": "PASS",
+            "initialization": {
+              "wall_seconds": 0.002181854,
+              "cpu_seconds": 0.002182666
+            },
+            "prepare": {
+              "wall_seconds": 0.002518719,
+              "cpu_seconds": 0.002520146
+            },
+            "simulated_approve": {
+              "wall_seconds": 0.001210855,
+              "cpu_seconds": 0.001212772
+            },
+            "execute": {
+              "wall_seconds": 0.00884385,
+              "cpu_seconds": 0.008845903
+            },
+            "measured_phase_wall_seconds": 0.012573424,
+            "new_transactions_per_execution_second": 7915.10484687099,
+            "ledger_rows": 270,
+            "new_transactions": 70,
+            "approval_events": 1,
+            "checkpoint_events": 70,
+            "replay_unchanged": true,
+            "unapproved_rejected": true,
+            "human_seconds": null,
+            "human_approval_time": null
+          }
+        ]
+      },
+      "median_execute_seconds": {
+        "before": 0.170443083,
+        "after": 0.008994902
+      },
+      "elapsed_ratio": 18.9488538063005,
+      "status": "PASS"
+    },
+    {
+      "source_rows": 1000,
+      "history_rows": 2000,
+      "new_rows": 700,
+      "input_sha256": {
+        "history.csv": "77ad3c5b31e0a16146b0dba105f9f27eae321168b91d62108ddca2dc14df43a1",
+        "source.csv": "e267bcf7a21cd1539f8209eb46135f98b9aafbb226e480a0b1e36a3971712f57"
+      },
+      "results": {
+        "before": [
+          {
+            "status": "PASS",
+            "initialization": {
+              "wall_seconds": 0.019251727,
+              "cpu_seconds": 0.019178641
+            },
+            "prepare": {
+              "wall_seconds": 0.020451194,
+              "cpu_seconds": 0.020451726
+            },
+            "simulated_approve": {
+              "wall_seconds": 0.009117292,
+              "cpu_seconds": 0.009118048
+            },
+            "execute": {
+              "wall_seconds": 15.716847363,
+              "cpu_seconds": 15.681403806
+            },
+            "measured_phase_wall_seconds": 15.746415849,
+            "new_transactions_per_execution_second": 44.53819419586101,
+            "ledger_rows": 2700,
+            "new_transactions": 700,
+            "approval_events": 1,
+            "checkpoint_events": 700,
+            "replay_unchanged": true,
+            "unapproved_rejected": true,
+            "human_seconds": null,
+            "human_approval_time": null
+          },
+          {
+            "status": "PASS",
+            "initialization": {
+              "wall_seconds": 0.010987746,
+              "cpu_seconds": 0.010989326
+            },
+            "prepare": {
+              "wall_seconds": 0.014891008,
+              "cpu_seconds": 0.014877662
+            },
+            "simulated_approve": {
+              "wall_seconds": 0.007133079,
+              "cpu_seconds": 0.007133535
+            },
+            "execute": {
+              "wall_seconds": 12.883870951,
+              "cpu_seconds": 12.866322582
+            },
+            "measured_phase_wall_seconds": 12.905895038,
+            "new_transactions_per_execution_second": 54.33149731646982,
+            "ledger_rows": 2700,
+            "new_transactions": 700,
+            "approval_events": 1,
+            "checkpoint_events": 700,
+            "replay_unchanged": true,
+            "unapproved_rejected": true,
+            "human_seconds": null,
+            "human_approval_time": null
+          },
+          {
+            "status": "PASS",
+            "initialization": {
+              "wall_seconds": 0.010657181,
+              "cpu_seconds": 0.010659607
+            },
+            "prepare": {
+              "wall_seconds": 0.019095117,
+              "cpu_seconds": 0.019096357
+            },
+            "simulated_approve": {
+              "wall_seconds": 0.013947365,
+              "cpu_seconds": 0.013947813
+            },
+            "execute": {
+              "wall_seconds": 12.477299814,
+              "cpu_seconds": 12.476084267
+            },
+            "measured_phase_wall_seconds": 12.510342296000001,
+            "new_transactions_per_execution_second": 56.10188185223967,
+            "ledger_rows": 2700,
+            "new_transactions": 700,
+            "approval_events": 1,
+            "checkpoint_events": 700,
+            "replay_unchanged": true,
+            "unapproved_rejected": true,
+            "human_seconds": null,
+            "human_approval_time": null
+          }
+        ],
+        "after": [
+          {
+            "status": "PASS",
+            "initialization": {
+              "wall_seconds": 0.010651924,
+              "cpu_seconds": 0.010652908
+            },
+            "prepare": {
+              "wall_seconds": 0.017065582,
+              "cpu_seconds": 0.017064787
+            },
+            "simulated_approve": {
+              "wall_seconds": 0.007477111,
+              "cpu_seconds": 0.007477375
+            },
+            "execute": {
+              "wall_seconds": 0.096659544,
+              "cpu_seconds": 0.096337772
+            },
+            "measured_phase_wall_seconds": 0.121202237,
+            "new_transactions_per_execution_second": 7241.9129144660565,
+            "ledger_rows": 2700,
+            "new_transactions": 700,
+            "approval_events": 1,
+            "checkpoint_events": 700,
+            "replay_unchanged": true,
+            "unapproved_rejected": true,
+            "human_seconds": null,
+            "human_approval_time": null
+          },
+          {
+            "status": "PASS",
+            "initialization": {
+              "wall_seconds": 0.011250099,
+              "cpu_seconds": 0.011229279
+            },
+            "prepare": {
+              "wall_seconds": 0.017120047,
+              "cpu_seconds": 0.017121508
+            },
+            "simulated_approve": {
+              "wall_seconds": 0.009823976,
+              "cpu_seconds": 0.009824423
+            },
+            "execute": {
+              "wall_seconds": 0.100443968,
+              "cpu_seconds": 0.099802784
+            },
+            "measured_phase_wall_seconds": 0.127387991,
+            "new_transactions_per_execution_second": 6969.059605450872,
+            "ledger_rows": 2700,
+            "new_transactions": 700,
+            "approval_events": 1,
+            "checkpoint_events": 700,
+            "replay_unchanged": true,
+            "unapproved_rejected": true,
+            "human_seconds": null,
+            "human_approval_time": null
+          },
+          {
+            "status": "PASS",
+            "initialization": {
+              "wall_seconds": 0.011246445,
+              "cpu_seconds": 0.011256218
+            },
+            "prepare": {
+              "wall_seconds": 0.017610459,
+              "cpu_seconds": 0.017611937
+            },
+            "simulated_approve": {
+              "wall_seconds": 0.007151333,
+              "cpu_seconds": 0.007151513
+            },
+            "execute": {
+              "wall_seconds": 0.09873686,
+              "cpu_seconds": 0.098346429
+            },
+            "measured_phase_wall_seconds": 0.123498652,
+            "new_transactions_per_execution_second": 7089.550953919337,
+            "ledger_rows": 2700,
+            "new_transactions": 700,
+            "approval_events": 1,
+            "checkpoint_events": 700,
+            "replay_unchanged": true,
+            "unapproved_rejected": true,
+            "human_seconds": null,
+            "human_approval_time": null
+          }
+        ]
+      },
+      "median_execute_seconds": {
+        "before": 12.883870951,
+        "after": 0.09873686
+      },
+      "elapsed_ratio": 130.4869422726224,
+      "status": "PASS"
+    }
+  ],
+  "human_baseline": "NOT RUN",
+  "production_erp": "HOLD",
+  "performance_gate": "OBSERVE",
+  "exit_code": 0
+}

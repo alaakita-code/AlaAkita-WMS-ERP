@@ -1,0 +1,17 @@
+{
+  "scope": "release candidate page only",
+  "status": "VERIFIED",
+  "static_unit": "4/4 PASS",
+  "historical_original_DOM_logic": "PASS",
+  "historical_v3_structure": "PASS",
+  "cloudflare": "NOT RUN",
+  "github": "PENDING_PUBLICATION",
+  "source_core": "v3.0.2 Windows VERIFIED; program unchanged",
+  "page_sha256": "11ddf4e72f3925f41c23f2665de78a97b4b55ebefb26783390af128fd875cb5c",
+  "development_browser": "HOLD: no launchable existing browser in development",
+  "windows_release_browser": {
+    "status": "PASS",
+    "exit_code": 0,
+    "source": "User-provided terminal result PASS | exit 0; VERIFIED | exit 0. Browser JSON and screenshots were not provided; not independently rerun."
+  }
+}

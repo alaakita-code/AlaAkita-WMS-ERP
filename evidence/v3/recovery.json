@@ -1,0 +1,174 @@
+{
+  "status": "PASS",
+  "scope": "local process and injected faults; not device/power failure",
+  "cases": [
+    {
+      "case": "test_backup_forecast_refuses_low_space",
+      "expected": "自動備份空間不足拒絕設定",
+      "actual": "符合獨立斷言",
+      "status": "PASS",
+      "duration_seconds": 0.008973422000053688
+    },
+    {
+      "case": "test_backup_never_directly_executable",
+      "expected": "備份不能直接執行",
+      "actual": "符合獨立斷言",
+      "status": "PASS",
+      "duration_seconds": 0.01165835000028892
+    },
+    {
+      "case": "test_backup_restore_requires_reconciliation",
+      "expected": "還原後 HOLD，核對後續跑，原帳本不變",
+      "actual": "符合獨立斷言",
+      "status": "PASS",
+      "duration_seconds": 0.02692662899971765
+    },
+    {
+      "case": "test_backup_target_failure_stops_after_commit",
+      "expected": "備份寫入失敗保留第一筆 checkpoint，核准後重跑",
+      "actual": "符合獨立斷言",
+      "status": "PASS",
+      "duration_seconds": 0.03872389200023463
+    },
+    {
+      "case": "test_bad_backup_and_missing_disk",
+      "expected": "損毀備份及遺失帳本不得重建或續跑",
+      "actual": "符合獨立斷言",
+      "status": "PASS",
+      "duration_seconds": 0.011102832000688068
+    },
+    {
+      "case": "test_crash_after_commit",
+      "expected": "子程序於第一筆提交後以 97 結束；恢復確認一筆，完成三筆",
+      "actual": "符合獨立斷言",
+      "status": "PASS",
+      "duration_seconds": 0.08634419000009075
+    },
+    {
+      "case": "test_crash_inside_transaction",
+      "expected": "第二筆交易中強制結束；未提交筆回滾，完成三筆",
+      "actual": "符合獨立斷言",
+      "status": "PASS",
+      "duration_seconds": 0.07927543499954481
+    },
+    {
+      "case": "test_disk_full_export_recovery",
+      "expected": "模擬 ENOSPC，正式檔不存在，完成後再重建輸出",
+      "actual": "符合獨立斷言",
+      "status": "PASS",
+      "duration_seconds": 0.02248667900039436
+    },
+    {
+      "case": "test_existing_job_no_overwrite",
+      "expected": "已存在工作及清單原樣保留",
+      "actual": "符合獨立斷言",
+      "status": "PASS",
+      "duration_seconds": 0.008537721999346104
+    },
+    {
+      "case": "test_final_backup_failure_retry_without_reposting",
+      "expected": "完成後備份失敗時重新備份、不重複交易",
+      "actual": "符合獨立斷言",
+      "status": "PASS",
+      "duration_seconds": 0.03530123899963655
+    },
+    {
+      "case": "test_lock_other_process",
+      "expected": "第二程序不能取得工作鎖",
+      "actual": "符合獨立斷言",
+      "status": "PASS",
+      "duration_seconds": 0.0730047930001092
+    },
+    {
+      "case": "test_no_approval_no_output",
+      "expected": "未核准不提交、不輸出",
+      "actual": "符合獨立斷言",
+      "status": "PASS",
+      "duration_seconds": 0.008886317000360577
+    },
+    {
+      "case": "test_periodic_backup_recoverable_checkpoint",
+      "expected": "週期快照包含已提交筆數，還原 HOLD 後續跑",
+      "actual": "符合獨立斷言",
+      "status": "PASS",
+      "duration_seconds": 0.042917980999845895
+    },
+    {
+      "case": "test_preflight_combined_limit",
+      "expected": "超出合併帳本上限時不建立工作",
+      "actual": "符合獨立斷言",
+      "status": "PASS",
+      "duration_seconds": 0.0520714019994557
+    },
+    {
+      "case": "test_preflight_conflict_preserves_input",
+      "expected": "資料衝突時不建立工作",
+      "actual": "符合獨立斷言",
+      "status": "PASS",
+      "duration_seconds": 0.00048441399940202245
+    },
+    {
+      "case": "test_preflight_estimate_over_budget",
+      "expected": "估計超預算時 HOLD",
+      "actual": "符合獨立斷言",
+      "status": "PASS",
+      "duration_seconds": 0.003499594000459183
+    },
+    {
+      "case": "test_preflight_low_disk",
+      "expected": "剩餘磁碟不足時 HOLD 且不建立工作",
+      "actual": "符合獨立斷言",
+      "status": "PASS",
+      "duration_seconds": 0.001060294000126305
+    },
+    {
+      "case": "test_preflight_low_resources_and_no_job",
+      "expected": "不足 RAM 時 HOLD 且不建立工作",
+      "actual": "符合獨立斷言",
+      "status": "PASS",
+      "duration_seconds": 0.0005326919999788515
+    },
+    {
+      "case": "test_preflight_oversize_refused",
+      "expected": "來源超過 2 MiB 時拒絕",
+      "actual": "符合獨立斷言",
+      "status": "PASS",
+      "duration_seconds": 0.0033549609997862717
+    },
+    {
+      "case": "test_preflight_unknown_ram",
+      "expected": "無法量測 RAM 時 HOLD 且不建立工作",
+      "actual": "符合獨立斷言",
+      "status": "PASS",
+      "duration_seconds": 0.0004995220006094314
+    },
+    {
+      "case": "test_restore_interrupted_before_manifest_is_not_runnable",
+      "expected": "還原中斷不得發布可執行清單",
+      "actual": "符合獨立斷言",
+      "status": "PASS",
+      "duration_seconds": 0.012494499000240467
+    },
+    {
+      "case": "test_restore_no_bypass",
+      "expected": "備份還原未核對不得啟動",
+      "actual": "符合獨立斷言",
+      "status": "PASS",
+      "duration_seconds": 0.011850708000565646
+    },
+    {
+      "case": "test_tampered_source_and_result",
+      "expected": "輸入或輸出變更時拒絕覆寫",
+      "actual": "符合獨立斷言",
+      "status": "PASS",
+      "duration_seconds": 0.016477983000186214
+    },
+    {
+      "case": "test_time_budget_at_transaction_boundary",
+      "expected": "超時在逐筆安全點暫停",
+      "actual": "符合獨立斷言",
+      "status": "PASS",
+      "duration_seconds": 0.0193359060003786
+    }
+  ]
+}

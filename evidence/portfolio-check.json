@@ -1,0 +1,98 @@
+{
+  "portfolio_version": "1.2.1",
+  "python_regression": {
+    "passed": 37,
+    "total": 37,
+    "environment": "Linux"
+  },
+  "scenario_suite": {
+    "passed": 16,
+    "total": 16,
+    "environment": "Linux",
+    "overlap_with_regression": true
+  },
+  "portfolio_js": {
+    "status": "PASS",
+    "method": "Node.js minimal DOM substitute",
+    "checks": [
+      "filter counts and active state",
+      "complete CSV irrespective of filter",
+      "CSV IDs match recorded cases",
+      "clipboard and fallback logic"
+    ]
+  },
+  "browser_visual": {
+    "status": "PASS",
+    "passed_checks": 24,
+    "total_checks": 24,
+    "exit_code": 0,
+    "source": "evidence/windows-browser-v1.2.1.json",
+    "source_sha256": "8af00398641520b80ed08d6962f6eebfd3b01ebcd10891eacb19143537824ae7",
+    "page_sha256": "d2b8eaca9348590bbfd2c4efe738bf5b9e0ccbe490aebc5079ed3f1c09d634fa",
+    "page_hash_matches": true,
+    "environment": "Windows / Python 3.13.1 / Playwright 1.66.0 / Chromium 160.0.8195.19",
+    "viewport_scope": "real Chromium, emulated sizes; physical mobile device not tested",
+    "source_type": "user-provided run report; not independently rerun by assistant",
+    "previous_local_preflight": {
+      "status": "HOLD",
+      "scope": "公開作品集，本機 Chromium 系瀏覽器的模擬視窗尺寸，非實體手機",
+      "page_sha256": "d2b8eaca9348590bbfd2c4efe738bf5b9e0ccbe490aebc5079ed3f1c09d634fa",
+      "os": "Linux",
+      "python": "3.12.16",
+      "attempts": [
+        {
+          "candidate": "Chromium",
+          "status": "HOLD",
+          "reason": "TargetClosedError"
+        }
+      ],
+      "viewports": [],
+      "playwright": "1.62.0",
+      "reason": "沒有可啟動的 Chrome、Chromium 或 Edge；未下載任何軟體。",
+      "exit_code": 2
+    }
+  },
+  "privacy_review": {
+    "status": "PASS",
+    "method": "allowlist and text pattern scan",
+    "scope": "sanitized package only",
+    "limitations": "not an exhaustive secret detection or legal review"
+  },
+  "publish": "NOT RUN",
+  "production_erp": "HOLD",
+  "lab_js": {
+    "status": "PASS",
+    "method": "Node.js differential and simulated DOM/storage tests"
+  },
+  "change_scope": "Public package: project documentation and verification evidence only; public/index.html, test scripts and lab unchanged",
+  "content_check": {
+    "status": "PASS",
+    "checks": [
+      "HTML nesting and unique IDs",
+      "valid internal anchor targets",
+      "non-AI and human-review purpose precedes evidence",
+      "isolated-test versus approval scope",
+      "unmeasured benefits disclosure"
+    ]
+  },
+  "browser_gate_tests": {
+    "status": "PASS",
+    "passed": 7,
+    "total": 7,
+    "scope": "3 gate/CSV and 4 clipboard tests, including CRLF reproduction and negative content tests; not real browser UI"
+  },
+  "windows_browser_v1.2.0": {
+    "status": "FAILED",
+    "passed_checks": 21,
+    "total_checks": 24,
+    "failed_checks": 3,
+    "failed_item": "實際剪貼簿內容",
+    "page_hash_matches_previous_release": true,
+    "source": "evidence/windows-browser-v1.2.0.json",
+    "viewport_scope": "browser emulation, not physical phone"
+  },
+  "clipboard_diagnosis": {
+    "status": "VERIFIED_ON_RETEST",
+    "reason": "All three Windows browser comparisons have raw_equal=false, expected length 31, actual length 32, newline_normalized=true and PASS. Confirms CRLF/LF difference on retest; previous run raw data unavailable. Other text is still compared exactly."
+  }
+}

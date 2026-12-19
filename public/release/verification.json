@@ -1,0 +1,134 @@
+{
+  "version": "3.0.2",
+  "source": "User-provided Windows verification.json and terminal output; not independently rerun",
+  "scope": "Full local synthetic lab; no production ERP, physical device, or operational human-time acceptance",
+  "status": "VERIFIED",
+  "exit_code": 0,
+  "browser": "PASS",
+  "preflight": {
+    "status": "READY",
+    "reason": "EXISTING_BROWSER",
+    "repair_steps_count": 0
+  },
+  "python": "3.13.1",
+  "check_total": 20,
+  "check_passed": 20,
+  "checks": [
+    {
+      "name": "browser-preflight-unit",
+      "status": "PASS",
+      "exit_code": 0
+    },
+    {
+      "name": "report-path-unit",
+      "status": "PASS",
+      "exit_code": 0
+    },
+    {
+      "name": "inherited-regression-and-benchmark",
+      "status": "PASS",
+      "exit_code": 0
+    },
+    {
+      "name": "v2/python-regression",
+      "status": "PASS",
+      "exit_code": 0,
+      "unit_tests": 82,
+      "scenario_passed": 16,
+      "scenario_total": 16
+    },
+    {
+      "name": "v2/benchmark-unit",
+      "status": "PASS",
+      "exit_code": 0,
+      "unit_tests": 11
+    },
+    {
+      "name": "v2/browser-gate-unit",
+      "status": "PASS",
+      "exit_code": 0,
+      "unit_tests": 7
+    },
+    {
+      "name": "v2/js-differential",
+      "status": "PASS",
+      "exit_code": 0
+    },
+    {
+      "name": "v2/js-state",
+      "status": "PASS",
+      "exit_code": 0
+    },
+    {
+      "name": "v2/js-portfolio",
+      "status": "PASS",
+      "exit_code": 0
+    },
+    {
+      "name": "v2/operator-demo",
+      "status": "PASS",
+      "exit_code": 0,
+      "case_count": 16
+    },
+    {
+      "name": "v2/performance-comparison",
+      "status": "PASS",
+      "exit_code": 0,
+      "sizes": [
+        10,
+        100,
+        1000
+      ]
+    },
+    {
+      "name": "v2/original-browser",
+      "status": "PASS",
+      "exit_code": 0
+    },
+    {
+      "name": "v2/study-browser",
+      "status": "PASS",
+      "exit_code": 0
+    },
+    {
+      "name": "v2/v2-browser",
+      "status": "PASS",
+      "exit_code": 0
+    },
+    {
+      "name": "mutation",
+      "status": "PASS",
+      "exit_code": 0
+    },
+    {
+      "name": "recovery",
+      "status": "PASS",
+      "exit_code": 0
+    },
+    {
+      "name": "beginner-demo",
+      "status": "PASS",
+      "exit_code": 0
+    },
+    {
+      "name": "dashboard-structure",
+      "status": "PASS",
+      "exit_code": 0
+    },
+    {
+      "name": "dashboard-browser",
+      "status": "PASS",
+      "exit_code": 0
+    },
+    {
+      "name": "public-v3-browser",
+      "status": "PASS",
+      "exit_code": 0
+    }
+  ],
+  "limitations": [
+    "Nested checks overlap; counts not independent.",
+    "Prior v3.0.1 failure cause not independently established.",
+    "No code or UI changed after user verification; package source identity not independently checked against installed Windows file hashes."
+  ]
+}

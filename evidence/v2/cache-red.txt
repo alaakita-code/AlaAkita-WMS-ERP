@@ -1,0 +1,4 @@
+Pre-change execution: 9 tests, 1 failure, 6 errors; exit 1.
+Call-count oracle: AssertionError: 4 != 1.
+Six errors: planned row_transaction seam not implemented in reference.
+Two existing-behavior checks passed.

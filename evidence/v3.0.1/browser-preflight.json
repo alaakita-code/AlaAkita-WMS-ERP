@@ -1,0 +1,19 @@
+{
+  "status": "HOLD",
+  "repair_enabled": true,
+  "checks": [
+    {
+      "status": "HOLD",
+      "attempts": [
+        {
+          "candidate": "Chromium",
+          "status": "HOLD",
+          "reason": "MISSING_EXECUTABLE"
+        }
+      ],
+      "reason": "NO_LAUNCHABLE_BROWSER"
+    }
+  ],
+  "repair_steps": [],
+  "reason": "PREVIOUS_DOWNLOAD_DENIED"
+}

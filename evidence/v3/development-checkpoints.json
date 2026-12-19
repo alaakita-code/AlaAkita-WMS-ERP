@@ -1,0 +1,34 @@
+[
+  {
+    "stage": "development checkpoint",
+    "status": "VERIFIED_LOCAL",
+    "python_tests": 78,
+    "recovery_cases": 20,
+    "mutants_detected": 9,
+    "browser": "HOLD"
+  },
+  {
+    "stage": "development checkpoint",
+    "status": "VERIFIED_LOCAL",
+    "python_tests": 78,
+    "recovery_cases": 20,
+    "mutants_detected": 9,
+    "browser": "HOLD"
+  },
+  {
+    "stage": "development checkpoint",
+    "status": "VERIFIED_LOCAL",
+    "python_tests": 81,
+    "recovery_cases": 23,
+    "mutants_detected": 9,
+    "browser": "HOLD"
+  },
+  {
+    "stage": "final",
+    "status": "VERIFIED_LOCAL",
+    "python_tests": 82,
+    "recovery_cases": 24,
+    "mutants_detected": 9,
+    "browser": "HOLD"
+  }
+]

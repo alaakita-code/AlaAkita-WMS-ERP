@@ -1,0 +1,43 @@
+{
+  "version": "3.0.1",
+  "status": "HOLD",
+  "scope": "full",
+  "browser": "HOLD",
+  "checks": [
+    {
+      "name": "browser-preflight-unit",
+      "status": "PASS",
+      "exit_code": 0
+    }
+  ],
+  "resources": {
+    "python": "3.12.16",
+    "free_disk_bytes": 19770691584,
+    "required_disk_bytes": 134217728,
+    "available_ram_bytes": 9618841600,
+    "minimum_ram_bytes": 134217728,
+    "cpu_visible": 9,
+    "status": "READY"
+  },
+  "browser_preflight": {
+    "status": "HOLD",
+    "repair_enabled": true,
+    "checks": [
+      {
+        "status": "HOLD",
+        "attempts": [
+          {
+            "candidate": "Chromium",
+            "status": "HOLD",
+            "reason": "MISSING_EXECUTABLE"
+          }
+        ],
+        "reason": "NO_LAUNCHABLE_BROWSER"
+      }
+    ],
+    "repair_steps": [],
+    "reason": "PREVIOUS_DOWNLOAD_DENIED"
+  },
+  "reason": "PREVIOUS_DOWNLOAD_DENIED",
+  "exit_code": 2
+}

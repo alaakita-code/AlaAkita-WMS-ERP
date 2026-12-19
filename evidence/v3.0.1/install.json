@@ -1,0 +1,13 @@
+{
+  "scope": "actual Linux development environment",
+  "python": "3.12.16",
+  "playwright": "1.62.0",
+  "chromium_launcher": "PRESENT",
+  "chromium_core": "MISSING",
+  "install_command": "python -m playwright install chromium",
+  "install_exit_code": 1,
+  "download_http_status": 403,
+  "tool_internal_denial_count": 5,
+  "status": "BLOCKED",
+  "reason": "official download URL denied by environment; no bypass attempted"
+}

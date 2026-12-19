@@ -1,0 +1,58 @@
+[
+  {
+    "time": "2000-01-01T00:00:00.000Z",
+    "event": "核對",
+    "details": {
+      "READY": 0,
+      "HISTORY_DUPLICATE": 0,
+      "BATCH_DUPLICATE": 0,
+      "INVALID": 1,
+      "CONFLICT": 1
+    }
+  },
+  {
+    "time": "2000-01-01T00:00:01.000Z",
+    "event": "核對",
+    "details": {
+      "READY": 3,
+      "HISTORY_DUPLICATE": 1,
+      "BATCH_DUPLICATE": 1,
+      "INVALID": 0,
+      "CONFLICT": 0
+    }
+  },
+  {
+    "time": "2000-01-01T00:00:02.000Z",
+    "event": "核對",
+    "details": {
+      "READY": 3,
+      "HISTORY_DUPLICATE": 1,
+      "BATCH_DUPLICATE": 1,
+      "INVALID": 0,
+      "CONFLICT": 0
+    }
+  },
+  {
+    "time": "2000-01-01T00:00:03.000Z",
+    "event": "模擬入帳",
+    "details": {
+      "count": 3,
+      "ids": [
+        "TX-003",
+        "TX-004",
+        "TX-005"
+      ]
+    }
+  },
+  {
+    "time": "2000-01-01T00:00:04.000Z",
+    "event": "核對",
+    "details": {
+      "READY": 0,
+      "HISTORY_DUPLICATE": 5,
+      "BATCH_DUPLICATE": 0,
+      "INVALID": 0,
+      "CONFLICT": 0
+    }
+  }
+]

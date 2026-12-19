@@ -1,0 +1,151 @@
+{
+  "status": "PASS",
+  "scope": "公開作品集，本機 Chromium 系瀏覽器的模擬視窗尺寸，非實體手機",
+  "page_sha256": "d2b8eaca9348590bbfd2c4efe738bf5b9e0ccbe490aebc5079ed3f1c09d634fa",
+  "os": "Windows",
+  "python": "3.13.1",
+  "attempts": [
+    {
+      "candidate": "Playwright Chromium",
+      "status": "READY"
+    }
+  ],
+  "viewports": [
+    {
+      "viewport": "1280x900",
+      "status": "PASS",
+      "checks": [
+        {
+          "name": "RWD 頁面無水平溢出及導覽切換",
+          "status": "PASS"
+        },
+        {
+          "name": "四個導覽錨點",
+          "status": "PASS"
+        },
+        {
+          "name": "四組篩選及全部欄位內容",
+          "status": "PASS"
+        },
+        {
+          "name": "手機寬表可水平捲動",
+          "status": "PASS"
+        },
+        {
+          "name": "篩選後下載仍完整、逐欄比對及 BOM",
+          "status": "PASS"
+        },
+        {
+          "name": "實際剪貼簿內容",
+          "status": "PASS",
+          "details": {
+            "raw_equal": false,
+            "newline_normalized": true,
+            "expected_length": 31,
+            "actual_length": 32
+          }
+        },
+        {
+          "name": "剪貼簿拒絕注入後選取文字",
+          "status": "PASS"
+        },
+        {
+          "name": "無 JavaScript 執行錯誤及外部請求",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "viewport": "390x844",
+      "status": "PASS",
+      "checks": [
+        {
+          "name": "RWD 頁面無水平溢出及導覽切換",
+          "status": "PASS"
+        },
+        {
+          "name": "四個導覽錨點",
+          "status": "PASS"
+        },
+        {
+          "name": "四組篩選及全部欄位內容",
+          "status": "PASS"
+        },
+        {
+          "name": "手機寬表可水平捲動",
+          "status": "PASS"
+        },
+        {
+          "name": "篩選後下載仍完整、逐欄比對及 BOM",
+          "status": "PASS"
+        },
+        {
+          "name": "實際剪貼簿內容",
+          "status": "PASS",
+          "details": {
+            "raw_equal": false,
+            "newline_normalized": true,
+            "expected_length": 31,
+            "actual_length": 32
+          }
+        },
+        {
+          "name": "剪貼簿拒絕注入後選取文字",
+          "status": "PASS"
+        },
+        {
+          "name": "無 JavaScript 執行錯誤及外部請求",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "viewport": "320x720",
+      "status": "PASS",
+      "checks": [
+        {
+          "name": "RWD 頁面無水平溢出及導覽切換",
+          "status": "PASS"
+        },
+        {
+          "name": "四個導覽錨點",
+          "status": "PASS"
+        },
+        {
+          "name": "四組篩選及全部欄位內容",
+          "status": "PASS"
+        },
+        {
+          "name": "手機寬表可水平捲動",
+          "status": "PASS"
+        },
+        {
+          "name": "篩選後下載仍完整、逐欄比對及 BOM",
+          "status": "PASS"
+        },
+        {
+          "name": "實際剪貼簿內容",
+          "status": "PASS",
+          "details": {
+            "raw_equal": false,
+            "newline_normalized": true,
+            "expected_length": 31,
+            "actual_length": 32
+          }
+        },
+        {
+          "name": "剪貼簿拒絕注入後選取文字",
+          "status": "PASS"
+        },
+        {
+          "name": "無 JavaScript 執行錯誤及外部請求",
+          "status": "PASS"
+        }
+      ]
+    }
+  ],
+  "playwright": "1.66.0",
+  "browser": "Playwright Chromium",
+  "browser_version": "160.0.8195.19",
+  "exit_code": 0
+}

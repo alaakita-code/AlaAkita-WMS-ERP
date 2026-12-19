@@ -1,0 +1,3 @@
+transaction_id,date,site,sku,direction,quantity
+TX-001,2026-11-30,TPE-001,RRU-01,OUT,9
+TX-006,2026-12-04,TPE-003,FIBER-10M,OUT,0

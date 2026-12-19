@@ -1,0 +1,29 @@
+"""Generate a public static case-study from persisted verified synthetic evidence."""
+import json
+from pathlib import Path
+ROOT=Path(__file__).resolve().parents[1]
+def render():
+    m=json.loads((ROOT/'evidence/v2/comparison.json').read_text(encoding='utf-8'))
+    d=json.loads((ROOT/'evidence/v2/demo.json').read_text(encoding='utf-8'))
+    assert m['status']==d['status']=='PASS' and len(m['samples'])==3
+    rows=[]
+    for s in m['samples']:
+        t=s['median_execute_seconds']
+        rows.append(f'<tr><td>{s["source_rows"]:,}</td><td>{s["new_rows"]:,}</td><td>{t["before"]:.4f}</td><td>{t["after"]:.4f}</td><td>{s["elapsed_ratio"]:.2f}×</td></tr>')
+    last=m['samples'][-1]
+    bars=[]
+    for k,label in [('before','改善前'),('after','改善後')]:
+        v=last['median_execute_seconds'][k]
+        pct=v/last['median_execute_seconds']['before']*100
+        bars.append(f'<div class="bar-label"><span>{label}</span><strong>{v:.4f} 秒</strong></div><div class="track"><div class="bar" style="width:{pct:.4f}%"></div></div>')
+    return '''<!doctype html><html lang="zh-Hant-TW"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>WMS–ERP 流程改善與自動驗證｜AlaAkita</title><style>
+:root{color-scheme:light;--paper:#f4f5f1;--ink:#25282a;--blue:#2455a4;--muted:#606862;--line:#d9ded8}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 system-ui,"Noto Sans TC",sans-serif}header{background:white;position:sticky;top:0;border-bottom:1px solid var(--line);z-index:2}nav{max-width:1120px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;padding:12px 20px}nav strong{font-size:22px;letter-spacing:-1px}nav strong span{color:var(--blue)}nav a,a{color:var(--blue);text-underline-offset:4px}main,footer{max-width:1120px;margin:auto;padding:24px 20px}h1{font-size:clamp(30px,5vw,52px);line-height:1.2;margin:12px 0}h2{font-size:26px;margin:32px 0 12px;line-height:1.35}h3{font-size:18px;margin:0 0 8px}p{margin:8px 0 16px}.lead{font-size:21px;font-weight:700;color:var(--blue)}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.panel{padding:20px;border:1px solid var(--line);border-radius:12px;background:white;min-width:0}.kpi{font-size:32px;color:var(--blue);font-weight:750;line-height:1.15}.note{color:var(--muted);font-size:14px}.flow{display:flex;flex-wrap:wrap;align-items:center;gap:6px}.flow span{padding:8px 12px;background:#edf1f7;border-radius:7px}.flow b{color:var(--blue)}.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:white}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}th,td{padding:12px 14px;text-align:left;white-space:nowrap;border-bottom:1px solid var(--line)}th{background:#e8ebe8}tr:last-child td{border-bottom:0}.track{height:18px;background:#e8ecef;border-radius:4px;overflow:hidden;margin:4px 0 16px}.bar{height:100%;background:var(--blue)}.bar-label{display:flex;gap:8px;justify-content:space-between;align-items:center}.ok{color:#186650;font-weight:700}.hold{color:#91530a;font-weight:700}footer{font-size:14px;text-align:center;color:var(--muted);border-top:1px solid var(--line)}a:focus-visible,.table-wrap:focus-visible{outline:3px solid var(--blue);outline-offset:3px}section{scroll-margin-top:90px}@media(max-width:700px){main,footer{padding:16px}nav{padding:10px 16px}.grid{grid-template-columns:1fr}.panel{padding:16px}}
+</style></head><body><header><nav aria-label="導覽"><strong>Ala<span>Akita</span></strong><a href="../case-study/index.html">前期案例研究</a><a href="../index.html">原始驗收證據</a></nav></header><main>
+<h1>WMS–ERP 流程改善與自動驗證</h1><p class="lead">讓系統執行可重複的工作，讓人保留審核與決策。</p><p>不用 AI 模型或外部 API。以合成交易和本機 SQLite 比較交易流程、驗證安全邊界並重現結果。不是正式企業 ERP、財務入帳或庫存管理系統。</p>
+<div class="grid"><div class="panel"><div class="kpi">__DEMO__/__DEMO__</div><h3>整合示範檢查</h3><p class="note">腳本依預期判定模擬覆核，不代表真正人工核准。</p></div><div class="panel"><div class="kpi">__RATIO__×</div><h3>1,000 筆來源執行耗時比</h3><p class="note">改善前／後中位數；700 筆新增交易，非節省人工工時。</p></div></div>
+<section id="process"><h2>安全分工</h2><div class="panel"><div class="flow"><span>準備與比對</span><b>→</b><span>待審核</span><b>→</b><span>明確核准</span><b>→</b><span>逐筆執行</span><b>→</b><span>稽核驗證</span></div><p>衝突、非法資料及未知結果停止；HOLD 確認不是放行。中斷後須先覆核，再使用新的審核入口恢復。人工標籤不代表身分驗證。</p></div></section>
+<section id="performance"><h2>瓶頸量測與最佳化</h2><div class="panel"><h3>1,000 筆同一合成資料的執行階段</h3>__BARS__<p>原本每列重跑完整驗證。改為同一 SQLite 連線、每列獨立交易；外部提交一旦改變資料版本，立即重新驗證整份來源、帳本與 checkpoint。偵測到自訂 trigger 時停用快取。</p></div><div class="table-wrap" tabindex="0" role="region" aria-label="改善前後效能表"><table><thead><tr><th>來源</th><th>新增</th><th>改善前（秒）</th><th>改善後（秒）</th><th>耗時比</th></tr></thead><tbody>__ROWS__</tbody></table></div><p class="note">各規模各方法 3 次，交錯執行，均對照獨立佇列及帳本。此為當次 Linux 本機環境，中位數不代表 SLA，人工核准和等待不包含在量測中。</p></section>
+<section id="review"><h2>例外審核與自動回歸</h2><div class="grid"><div class="panel"><h3>可自動執行</h3><ul><li>固定合成資料及預期判定</li><li>效能前後比較、差異及回歸測試</li><li>待辦清單、稽核及完整性檢查</li></ul></div><div class="panel"><h3>保留人工決策</h3><ul><li>核准、退回、異常確認與恢復</li><li>現場流程與成效資料確認</li><li>權限、正式 ERP 整合及導入</li></ul></div></div><p class="ok">本機合成驗證：PASS</p><p class="hold">正式 ERP：HOLD；真實人工時間：NOT RUN；效能門檻：Observe。</p></section>
+<section id="reproduce"><h2>重現方法</h2><div class="panel"><p>下載專案後執行 <code>Run-Verify.cmd</code>（Windows）或 <code>python -B verify_v2.py</code>。產生獨立報告，不使用既有帳本、不自動安裝工具。新版頁面實際瀏覽器驗收依執行環境另列狀態；不能用 DOM 替代測試冒充畫面驗收。</p><p>實際操作時使用 <code>lab/review.py</code>。此入口不自動核准或提交；既有 workflow 訓練入口保留相容性，不構成授權隔離。完整說明見專案 README。</p></div></section></main><footer>WMS–ERP 流程改善與自動驗證 v2.0.0 · AlaAkita</footer></body></html>'''.replace('__DEMO__',str(len(d['cases']))).replace('__RATIO__',f'{last["elapsed_ratio"]:.2f}').replace('__BARS__',''.join(bars)).replace('__ROWS__',''.join(rows))
+if __name__=='__main__':
+    p=ROOT/'public/v2/index.html';p.parent.mkdir(exist_ok=True);p.write_text(render(),encoding='utf-8')

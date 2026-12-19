@@ -1,0 +1,89 @@
+{
+  "status": "PASS",
+  "scope": "synthetic local E2E; scripted decisions, not human authorization",
+  "cases": [
+    {
+      "case": "PREPARE_REVIEW",
+      "status": "PASS"
+    },
+    {
+      "case": "UNAPPROVED_BLOCKED",
+      "status": "PASS"
+    },
+    {
+      "case": "APPROVE_WITHOUT_POST",
+      "status": "PASS"
+    },
+    {
+      "case": "INTERRUPT",
+      "status": "PASS"
+    },
+    {
+      "case": "RESUME_NOTICE",
+      "status": "PASS"
+    },
+    {
+      "case": "STOP_BLOCKS_RESUME",
+      "status": "PASS"
+    },
+    {
+      "case": "REVIEW_RESUME",
+      "status": "PASS"
+    },
+    {
+      "case": "COMPLETE",
+      "status": "PASS"
+    },
+    {
+      "case": "LEDGER_ORACLE",
+      "status": "PASS"
+    },
+    {
+      "case": "REPLAY",
+      "status": "PASS"
+    },
+    {
+      "case": "CONFLICT_HOLD",
+      "status": "PASS"
+    },
+    {
+      "case": "ACK_STILL_HOLD",
+      "status": "PASS"
+    },
+    {
+      "case": "REJECT_HOLD",
+      "status": "PASS"
+    },
+    {
+      "case": "EVIDENCE_VERIFY",
+      "status": "PASS"
+    },
+    {
+      "case": "EXCEPTION_QUEUE_AND_LEDGER",
+      "status": "PASS"
+    },
+    {
+      "case": "NO_FABRICATED_HUMAN_TIME",
+      "status": "PASS"
+    }
+  ],
+  "ledger_count": 5,
+  "new_transactions": 3,
+  "exceptions": 2,
+  "time_study": {
+    "status": "NOT RUN",
+    "pairs": 0,
+    "human_savings": null,
+    "note": "尚無實際配對量測"
+  },
+  "notice_actions": [
+    {
+      "status": "HOLD",
+      "action": "INVESTIGATE"
+    },
+    {
+      "status": "HOLD",
+      "action": "ACKNOWLEDGE"
+    }
+  ]
+}

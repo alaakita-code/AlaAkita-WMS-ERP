@@ -1,0 +1,80 @@
+{
+  "scope": "targeted critical guards; temporary source copies, not full mutation coverage",
+  "status": "PASS",
+  "records": [
+    {
+      "id": "M01_APPROVAL",
+      "status": "KILLED",
+      "test": "test_workflow.WorkflowTest.test_approval_gate",
+      "baseline_exit": 0,
+      "mutant_exit": 1,
+      "detector": "assertion_or_runtime_error"
+    },
+    {
+      "id": "M02_EXTERNAL_CHANGE",
+      "status": "KILLED",
+      "test": "test_execution_cache.CacheTests.test_external_conflict_between_rows",
+      "baseline_exit": 0,
+      "mutant_exit": 1,
+      "detector": "assertion_or_runtime_error"
+    },
+    {
+      "id": "M03_DEDUP",
+      "status": "KILLED",
+      "test": "test_execution_cache.CacheTests.test_identical_external_row_between_rows",
+      "baseline_exit": 0,
+      "mutant_exit": 1,
+      "detector": "assertion_or_runtime_error"
+    },
+    {
+      "id": "M04_ATOMIC_AUDIT",
+      "status": "KILLED",
+      "test": "test_execution_cache.CacheTests.test_atomic_checkpoint_failure_rolls_back",
+      "baseline_exit": 0,
+      "mutant_exit": 1,
+      "detector": "assertion_or_runtime_error"
+    },
+    {
+      "id": "M05_RESUME_GATE",
+      "status": "KILLED",
+      "test": "test_execution_cache.CacheTests.test_strict_resume_gate_between_rows",
+      "baseline_exit": 0,
+      "mutant_exit": 1,
+      "detector": "assertion_or_runtime_error"
+    },
+    {
+      "id": "M06_SOURCE_HASH",
+      "status": "KILLED",
+      "test": "test_job_v3.JobTests.test_tampered_source_and_result",
+      "baseline_exit": 0,
+      "mutant_exit": 1,
+      "detector": "assertion_or_runtime_error"
+    },
+    {
+      "id": "M07_RESTORE_GATE",
+      "status": "KILLED",
+      "test": "test_job_v3.JobTests.test_restore_no_bypass",
+      "baseline_exit": 0,
+      "mutant_exit": 1,
+      "detector": "assertion_or_runtime_error"
+    },
+    {
+      "id": "M08_RAM_GATE",
+      "status": "KILLED",
+      "test": "test_job_v3.JobTests.test_preflight_low_resources_and_no_job",
+      "baseline_exit": 0,
+      "mutant_exit": 1,
+      "detector": "assertion_or_runtime_error"
+    },
+    {
+      "id": "M09_DISK_GATE",
+      "status": "KILLED",
+      "test": "test_job_v3.JobTests.test_preflight_low_disk",
+      "baseline_exit": 0,
+      "mutant_exit": 1,
+      "detector": "assertion_or_runtime_error"
+    }
+  ],
+  "killed": 9,
+  "total": 9
+}

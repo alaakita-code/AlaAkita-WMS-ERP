@@ -1,0 +1,62 @@
+{
+  "scope": "baseline v1.3.0 cProfile, 100 source rows 70 writes, profiling overhead included",
+  "total_seconds": 0.34299023300000037,
+  "functions": [
+    {
+      "module": "workflow.py",
+      "function": "execute",
+      "calls": 1,
+      "self_seconds": 0.007486679,
+      "cumulative_seconds": 0.342971018
+    },
+    {
+      "module": "pipeline.py",
+      "function": "validate",
+      "calls": 28755,
+      "self_seconds": 0.046858242,
+      "cumulative_seconds": 0.20583287500000003
+    },
+    {
+      "module": "pipeline.py",
+      "function": "classify",
+      "calls": 71,
+      "self_seconds": 0.011337017000000001,
+      "cumulative_seconds": 0.189911976
+    },
+    {
+      "module": "workflow.py",
+      "function": "check_integrity",
+      "calls": 71,
+      "self_seconds": 0.0025607860000000002,
+      "cumulative_seconds": 0.079144616
+    },
+    {
+      "module": "workflow.py",
+      "function": "ledger",
+      "calls": 72,
+      "self_seconds": 0.018895186,
+      "cumulative_seconds": 0.026087758000000003
+    },
+    {
+      "module": "workflow.py",
+      "function": "tx",
+      "calls": 142,
+      "self_seconds": 0.000310789,
+      "cumulative_seconds": 0.019873457
+    },
+    {
+      "module": "workflow.py",
+      "function": "dump",
+      "calls": 142,
+      "self_seconds": 0.00018347800000000002,
+      "cumulative_seconds": 0.005143782
+    },
+    {
+      "module": "__init__.py",
+      "function": "loads",
+      "calls": 73,
+      "self_seconds": 0.00014155300000000002,
+      "cumulative_seconds": 0.0025338120000000003
+    }
+  ]
+}

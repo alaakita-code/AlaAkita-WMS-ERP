@@ -1,0 +1,119 @@
+{
+  "version": "3.0.1",
+  "status": "CORE_VERIFIED",
+  "scope": "core-only",
+  "browser": "NOT CLAIMED",
+  "checks": [
+    {
+      "name": "browser-preflight-unit",
+      "status": "PASS",
+      "exit_code": 0
+    },
+    {
+      "name": "inherited-regression-and-benchmark",
+      "status": "PASS",
+      "exit_code": 0
+    },
+    {
+      "name": "v2/python-regression",
+      "status": "PASS",
+      "exit_code": 0,
+      "unit_tests": 82,
+      "scenario_passed": 16,
+      "scenario_total": 16
+    },
+    {
+      "name": "v2/benchmark-unit",
+      "status": "PASS",
+      "exit_code": 0,
+      "unit_tests": 10
+    },
+    {
+      "name": "v2/browser-gate-unit",
+      "status": "PASS",
+      "exit_code": 0,
+      "unit_tests": 7
+    },
+    {
+      "name": "v2/js-differential",
+      "status": "PASS",
+      "exit_code": 0
+    },
+    {
+      "name": "v2/js-state",
+      "status": "PASS",
+      "exit_code": 0
+    },
+    {
+      "name": "v2/js-portfolio",
+      "status": "PASS",
+      "exit_code": 0
+    },
+    {
+      "name": "v2/operator-demo",
+      "status": "PASS",
+      "exit_code": 0,
+      "case_count": 16
+    },
+    {
+      "name": "v2/performance-comparison",
+      "status": "PASS",
+      "exit_code": 0,
+      "sizes": [
+        10,
+        100,
+        1000
+      ]
+    },
+    {
+      "name": "v2/original-browser",
+      "status": "HOLD",
+      "exit_code": 2
+    },
+    {
+      "name": "v2/study-browser",
+      "status": "HOLD",
+      "exit_code": 2
+    },
+    {
+      "name": "v2/v2-browser",
+      "status": "HOLD",
+      "exit_code": 2
+    },
+    {
+      "name": "mutation",
+      "status": "PASS",
+      "exit_code": 0
+    },
+    {
+      "name": "recovery",
+      "status": "PASS",
+      "exit_code": 0
+    },
+    {
+      "name": "beginner-demo",
+      "status": "PASS",
+      "exit_code": 0
+    },
+    {
+      "name": "dashboard-structure",
+      "status": "PASS",
+      "exit_code": 0
+    },
+    {
+      "name": "dashboard-browser",
+      "status": "HOLD",
+      "exit_code": 2
+    }
+  ],
+  "resources": {
+    "python": "3.12.16",
+    "free_disk_bytes": 19771084800,
+    "required_disk_bytes": 134217728,
+    "available_ram_bytes": 9667747840,
+    "minimum_ram_bytes": 134217728,
+    "cpu_visible": 9,
+    "status": "READY"
+  },
+  "exit_code": 0
+}

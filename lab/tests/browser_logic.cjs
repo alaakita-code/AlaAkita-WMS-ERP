@@ -1,0 +1,18 @@
+const fs=require('fs'),vm=require('vm'),assert=require('assert'),cp=require('child_process');
+const src=fs.readFileSync('index.html','utf8').split('<script>')[1].split('</script>')[0];
+const pure=src.slice(0,src.indexOf('function notify'));
+const context=vm.createContext({document:{getElementById:()=>null}});
+vm.runInContext(pure,context);
+const evalJS=x=>vm.runInContext(x,context);
+const files=['history','current','conflict'].map(n=>fs.readFileSync('data/'+n+'.csv','utf8'));
+context.files=files;
+let normal=JSON.parse(evalJS('JSON.stringify(classify(parseCSV(files[1]),parseCSV(files[0])))'));
+let bad=JSON.parse(evalJS('JSON.stringify(classify(parseCSV(files[2]),parseCSV(files[0])))'));
+const py=JSON.parse(cp.execFileSync('python',['-c',"import json;from pipeline import *;print(json.dumps([classify(read_csv('data/current.csv'),read_csv('data/history.csv')),classify(read_csv('data/conflict.csv'),read_csv('data/history.csv'))]))"],{encoding:'utf8'}));
+assert.deepStrictEqual(normal,py[0]);assert.deepStrictEqual(bad,py[1]);
+assert.equal(normal.status,'READY');assert.equal(bad.status,'HOLD');
+assert.equal(evalJS('classify(demoCurrent,demoHistory.concat(classify(demoCurrent,demoHistory).queue)).status'),'EMPTY');
+assert.throws(()=>evalJS('parseCSV("bad")'));
+assert.throws(()=>evalJS('parseCSV(files[0]+\'"bad\')'));
+assert.equal(evalJS('valid(["TX-01","2026-02-29","TPE","SKU","IN","1"])'),false);
+console.log('PASS: JavaScript/Python differential (2 fixtures), idempotency, 2 parser failures, calendar validation.');

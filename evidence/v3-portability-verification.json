@@ -1,0 +1,25 @@
+{
+  "version": "3.0.2",
+  "scope": "development Linux Python 3.12; synthetic only",
+  "core": "CORE_VERIFIED",
+  "exit_code": 0,
+  "unit_tests": 82,
+  "scenario": "16/16",
+  "benchmark_unit": "11/11",
+  "report_paths_and_failure_propagation": "7/7 (separate final test run)",
+  "low_locale_render": "4/4",
+  "sqlite_lifecycle": "FAIL before fix; PASS after fix",
+  "full_browser": "HOLD",
+  "windows_v3_0_1": {
+    "preflight": "READY",
+    "nested_regression": "FAILED",
+    "root_cause": "not yet established"
+  },
+  "windows_v3_0_2": {
+    "status": "VERIFIED",
+    "browser": "PASS",
+    "exit_code": 0,
+    "checks": "20/20",
+    "source": "evidence/windows-v3.0.2-verification.json"
+  }
+}

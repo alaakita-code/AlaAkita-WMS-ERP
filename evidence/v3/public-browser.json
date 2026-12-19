@@ -1,0 +1,8 @@
+{
+  "status": "HOLD",
+  "page_sha256": "bdf10323acb1c1f01445597dfb8bad388104c4d9a46ccd4f4b0563d1cabcdb36",
+  "scope": "local responsive browser, not physical mobile device",
+  "viewports": [],
+  "reason": "No launchable existing browser; no install attempted.",
+  "exit_code": 2
+}

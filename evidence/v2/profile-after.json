@@ -1,0 +1,55 @@
+{
+  "scope": "v2 cProfile, 100 source rows 70 writes; profiling overhead included",
+  "total_seconds": 0.014515067000000001,
+  "functions": [
+    {
+      "module": "workflow.py",
+      "function": "execute",
+      "calls": 1,
+      "self_seconds": 0.000759178,
+      "cumulative_seconds": 0.014502581
+    },
+    {
+      "module": "workflow.py",
+      "function": "validated_snapshot",
+      "calls": 1,
+      "self_seconds": 4.2077000000000004e-05,
+      "cumulative_seconds": 0.003959639
+    },
+    {
+      "module": "pipeline.py",
+      "function": "validate",
+      "calls": 370,
+      "self_seconds": 0.0006135190000000001,
+      "cumulative_seconds": 0.0025717490000000003
+    },
+    {
+      "module": "workflow.py",
+      "function": "row_transaction",
+      "calls": 142,
+      "self_seconds": 6.8818e-05,
+      "cumulative_seconds": 0.002461607
+    },
+    {
+      "module": "pipeline.py",
+      "function": "classify",
+      "calls": 1,
+      "self_seconds": 0.000141488,
+      "cumulative_seconds": 0.002355082
+    },
+    {
+      "module": "workflow.py",
+      "function": "check_integrity",
+      "calls": 1,
+      "self_seconds": 3.8723e-05,
+      "cumulative_seconds": 0.001085183
+    },
+    {
+      "module": "workflow.py",
+      "function": "ledger",
+      "calls": 2,
+      "self_seconds": 0.000802174,
+      "cumulative_seconds": 0.000936617
+    }
+  ]
+}

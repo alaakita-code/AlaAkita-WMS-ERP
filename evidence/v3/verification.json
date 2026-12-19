@@ -1,0 +1,196 @@
+{
+  "version": "3.0.0",
+  "mode": "FULL",
+  "status": "VERIFIED_LOCAL",
+  "checks": [
+    {
+      "name": "inherited-regression-and-benchmark",
+      "status": "PASS",
+      "exit_code": 0
+    },
+    {
+      "name": "v2/python-regression",
+      "status": "PASS",
+      "exit_code": 0,
+      "unit_tests": 82,
+      "scenario_passed": 16,
+      "scenario_total": 16
+    },
+    {
+      "name": "v2/benchmark-unit",
+      "status": "PASS",
+      "exit_code": 0,
+      "unit_tests": 10
+    },
+    {
+      "name": "v2/browser-gate-unit",
+      "status": "PASS",
+      "exit_code": 0,
+      "unit_tests": 7
+    },
+    {
+      "name": "v2/js-differential",
+      "status": "PASS",
+      "exit_code": 0
+    },
+    {
+      "name": "v2/js-state",
+      "status": "PASS",
+      "exit_code": 0
+    },
+    {
+      "name": "v2/js-portfolio",
+      "status": "PASS",
+      "exit_code": 0
+    },
+    {
+      "name": "v2/operator-demo",
+      "status": "PASS",
+      "exit_code": 0,
+      "case_count": 16
+    },
+    {
+      "name": "v2/performance-comparison",
+      "status": "PASS",
+      "exit_code": 0,
+      "sizes": [
+        10,
+        100,
+        1000
+      ]
+    },
+    {
+      "name": "v2/original-browser",
+      "status": "HOLD",
+      "exit_code": 2
+    },
+    {
+      "name": "v2/study-browser",
+      "status": "HOLD",
+      "exit_code": 2
+    },
+    {
+      "name": "v2/v2-browser",
+      "status": "HOLD",
+      "exit_code": 2
+    },
+    {
+      "name": "mutation",
+      "status": "PASS",
+      "exit_code": 0
+    },
+    {
+      "name": "recovery",
+      "status": "PASS",
+      "exit_code": 0
+    },
+    {
+      "name": "beginner-demo",
+      "status": "PASS",
+      "exit_code": 0
+    },
+    {
+      "name": "dashboard-structure",
+      "status": "PASS",
+      "exit_code": 0
+    },
+    {
+      "name": "dashboard-browser",
+      "status": "HOLD",
+      "exit_code": 2
+    }
+  ],
+  "production_erp": "HOLD",
+  "human_time": "NOT RUN",
+  "physical_device_failure": "NOT RUN",
+  "environment": {
+    "python": "3.12.16",
+    "free_disk_bytes": 19773153280,
+    "required_disk_bytes": 134217728,
+    "available_ram_bytes": 9689300992,
+    "minimum_ram_bytes": 134217728,
+    "cpu_visible": 9,
+    "status": "READY"
+  },
+  "browser": "HOLD",
+  "inherited": {
+    "version": "2.0.0",
+    "scope": "isolated synthetic local lab; no real ERP or human approval",
+    "mode": "FULL",
+    "status": "VERIFIED_LOCAL",
+    "python": "3.12.16",
+    "checks": [
+      {
+        "name": "python-regression",
+        "status": "PASS",
+        "exit_code": 0,
+        "unit_tests": 82,
+        "scenario_passed": 16,
+        "scenario_total": 16
+      },
+      {
+        "name": "benchmark-unit",
+        "status": "PASS",
+        "exit_code": 0,
+        "unit_tests": 10
+      },
+      {
+        "name": "browser-gate-unit",
+        "status": "PASS",
+        "exit_code": 0,
+        "unit_tests": 7
+      },
+      {
+        "name": "js-differential",
+        "status": "PASS",
+        "exit_code": 0
+      },
+      {
+        "name": "js-state",
+        "status": "PASS",
+        "exit_code": 0
+      },
+      {
+        "name": "js-portfolio",
+        "status": "PASS",
+        "exit_code": 0
+      },
+      {
+        "name": "operator-demo",
+        "status": "PASS",
+        "exit_code": 0,
+        "case_count": 16
+      },
+      {
+        "name": "performance-comparison",
+        "status": "PASS",
+        "exit_code": 0,
+        "sizes": [
+          10,
+          100,
+          1000
+        ]
+      },
+      {
+        "name": "original-browser",
+        "status": "HOLD",
+        "exit_code": 2
+      },
+      {
+        "name": "study-browser",
+        "status": "HOLD",
+        "exit_code": 2
+      },
+      {
+        "name": "v2-browser",
+        "status": "HOLD",
+        "exit_code": 2
+      }
+    ],
+    "production_erp": "HOLD",
+    "human_time": "NOT RUN",
+    "browser": "HOLD",
+    "exit_code": 0
+  },
+  "exit_code": 0
+}

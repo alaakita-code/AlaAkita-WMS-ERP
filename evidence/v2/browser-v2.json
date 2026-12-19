@@ -1,0 +1,8 @@
+{
+  "status": "HOLD",
+  "scope": "local v2 case-study page; simulated viewports, not physical devices",
+  "page_sha256": "f73a45e28a2f44afd378dc76e5a18496f6092ef5fd5146da7d2ea2b2dadaaf08",
+  "viewports": [],
+  "reason": "No launchable existing browser; no download attempted.",
+  "exit_code": 2
+}

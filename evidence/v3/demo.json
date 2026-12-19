@@ -1,0 +1,99 @@
+{
+  "status": "PASS",
+  "scope": "synthetic mock, scripted approvals, local backup (not physical device failure)",
+  "timeline": [
+    {
+      "step": "執行前檢查與準備",
+      "status": "READY",
+      "planned": 3,
+      "committed": 0,
+      "pending": 3,
+      "posted": 0,
+      "result": "NOT_READY"
+    },
+    {
+      "step": "模擬核准（僅測試）",
+      "status": "APPROVED",
+      "planned": 3,
+      "committed": 0,
+      "pending": 3,
+      "posted": 0,
+      "result": "NOT_READY"
+    },
+    {
+      "step": "模擬中斷，保留第一筆",
+      "status": "PAUSED",
+      "planned": 3,
+      "committed": 1,
+      "pending": 2,
+      "posted": 1,
+      "result": "NOT_READY"
+    },
+    {
+      "step": "建立並驗證時間點備份",
+      "status": "BACKUP_VERIFIED",
+      "committed": 1
+    },
+    {
+      "step": "還原至新工作資料夾",
+      "status": "HOLD_RECONCILE",
+      "planned": 3,
+      "committed": 1,
+      "pending": 2,
+      "posted": 1,
+      "result": "NOT_READY"
+    },
+    {
+      "step": "未核對還原遭拒絕",
+      "status": "EXPECTED_BLOCK"
+    },
+    {
+      "step": "模擬核對備份範圍",
+      "status": "PAUSED",
+      "planned": 3,
+      "committed": 1,
+      "pending": 2,
+      "posted": 1,
+      "result": "NOT_READY"
+    },
+    {
+      "step": "模擬恢復覆核",
+      "status": "APPROVED",
+      "planned": 3,
+      "committed": 1,
+      "pending": 2,
+      "posted": 1,
+      "result": "NOT_READY"
+    },
+    {
+      "step": "續跑剩餘兩筆，結果驗證",
+      "status": "COMPLETED",
+      "planned": 3,
+      "committed": 3,
+      "pending": 0,
+      "posted": 3,
+      "result": "VERIFIED"
+    },
+    {
+      "step": "重跑不重複交易",
+      "status": "COMPLETED",
+      "planned": 3,
+      "committed": 3,
+      "pending": 0,
+      "posted": 3,
+      "result": "VERIFIED"
+    }
+  ],
+  "planned": 3,
+  "committed_before_pause": 1,
+  "remaining_before_resume": 2,
+  "committed_final": 3,
+  "duplicate_posted": 0,
+  "pilot": {
+    "rows": 3,
+    "seconds": 0.05030325600000651
+  },
+  "estimated_seconds": 1,
+  "time_budget_seconds": 120,
+  "physical_device_failure": "NOT RUN"
+}
