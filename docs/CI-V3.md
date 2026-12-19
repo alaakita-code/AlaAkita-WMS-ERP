@@ -1,5 +1,7 @@
-# 持續整合
+# 持續整合與發布驗收
 
-GitHub Actions 提供手動觸發的 Windows／Linux 驗收工作流程樣板 .github/workflows/verify.yml；不會在 push 後自動觸發，也不部署。使用者先確認帳號方案、免費額度、公私有儲存庫與安全政策，再決定是否啟用，禁止因專案產生額外付費。現階段遠端 CI NOT RUN。本機 verify_v3.py 已是相同驗收入口；CI 不會替代真實設備與人員核准。
+本機核心驗收：`python -B verify_v3_1.py`。作品頁獨立門禁：`python -B verify_release.py`。
 
-更新：v3.0.1 的現行樣板先準備 Python 3.12 與 Node.js 22，使用 verify_v3_1.py 做實際瀏覽器前置檢查、有限修復與嚴格驗收。仍為手動觸發，遠端 NOT RUN。
+GitHub Actions 的 `.github/workflows/verify.yml` 為手動觸發工作流程：Windows／Linux 先進行完整核心驗收，再獨立驗收最新作品頁。未設定 push 自動觸發，避免非必要的重複驗證與額度使用。遠端 CI 以實際工作流程結果為準，不將樣板存在視為已通過。
+
+作品頁局部更新時，使用本機作品頁門禁即可，不需要重跑交易流程。CI 不替代正式設備、ERP、業務授權及人工覆核。依帳號方案與免費額度自行決定是否執行，不啟用額外付費服務。

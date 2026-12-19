@@ -21,3 +21,5 @@ jobs:
           node-version: '22'
       - name: Preflight, repair if needed and full verification
         run: python -B verify_v3_1.py
+      - name: Verify latest portfolio independently
+        run: python -B verify_release.py

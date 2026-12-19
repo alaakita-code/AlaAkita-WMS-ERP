@@ -15,11 +15,12 @@ def main():
         r['preflight']=env['status'];r['reason']=env.get('reason')
         if env['status']!='READY':
             # Reuse a sibling project's existing isolated interpreter, without changing it.
-            existing=bp.venv_python(ROOT.parent/'AlaAkita-WMS-ERP'/'.venv-browser')
-            if existing.is_file():
-                fallback=bp.check_runtime(existing,out,'existing-project-browser')
-                if fallback['status']=='READY':
-                    python=existing;r['preflight']='READY';r['reason']='EXISTING_PROJECT_BROWSER'
+            for i,base in enumerate((ROOT.parent/'AlaAkita-WMS-ERP', ROOT.parent.parent/'AlaAkita-WMS-ERP')):
+                existing=bp.venv_python(base/'.venv-browser')
+                if existing.is_file():
+                    fallback=bp.check_runtime(existing,out,f'existing-project-browser-{i}')
+                    if fallback['status']=='READY':
+                        python=existing;r['preflight']='READY';r['reason']='EXISTING_PROJECT_BROWSER';break
             if r['preflight']!='READY':return code
         proc=subprocess.run([str(python),'-B',str(ROOT/'tests/release_browser.py'),str(out/'browser')],cwd=ROOT,timeout=180)
         code=proc.returncode;r['status']='VERIFIED' if code==0 else 'HOLD' if code==2 else 'FAILED'

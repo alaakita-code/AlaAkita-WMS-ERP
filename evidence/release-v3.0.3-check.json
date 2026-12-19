@@ -1,0 +1,29 @@
+{
+  "portfolio_version": "3.0.3",
+  "scope": "Synchronized README and release page only; core unchanged",
+  "status": "VERIFIED",
+  "exit_code": 0,
+  "platform": "Windows",
+  "static_and_sync": "PASS",
+  "browser": "PASS",
+  "page_sha256": "a7871425b6e4e4df5bad104b55d292f30d1d093148f8f51f21fe5f1b78f3bd3c",
+  "readme_sha256": "5fa417df4a8b78b9ea296a775fd2d27dcf309ddbb135e9c71c76c9bc0c2a1570",
+  "project_evidence_sha256": "fe2375796ba94bac73bd59f5d92e3000df734bb3b36ad62d6c7eeba2587d3424",
+  "viewports": [
+    {
+      "width": 1280,
+      "height": 900,
+      "status": "PASS"
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "status": "PASS"
+    },
+    {
+      "width": 320,
+      "height": 720,
+      "status": "PASS"
+    }
+  ]
+}

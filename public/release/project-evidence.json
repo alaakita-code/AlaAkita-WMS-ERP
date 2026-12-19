@@ -1,0 +1,103 @@
+{
+  "portfolio_version": "3.0.3",
+  "core_acceptance_version": "3.0.2",
+  "scope": "Local synthetic data; no production ERP or measured human-time savings",
+  "windows": {
+    "passed": 20,
+    "total": 20,
+    "python_tests": 82,
+    "scenarios_passed": 16,
+    "scenarios_total": 16,
+    "benchmark_tests": 11,
+    "browser_gates": 5
+  },
+  "recovery": {
+    "version": "3.0.0",
+    "passed": 24,
+    "total": 24,
+    "planned": 3,
+    "before_pause": 1,
+    "final": 3,
+    "duplicate_posted": 0
+  },
+  "mutation": {
+    "version": "3.0.0",
+    "detected": 9,
+    "total": 9
+  },
+  "pad": {
+    "scope": "Windows Power Automate Desktop against a local synthetic ERP; historical manual scenario execution",
+    "source": "Transcribed from supplied PAD screen evidence and audit CSV excerpts; not the original PAD export or raw audit file",
+    "cases": [
+      {
+        "field": "transaction_id",
+        "result": "CONFLICT_transaction_id",
+        "method": "injected transaction ID mismatch",
+        "status": "PASS"
+      },
+      {
+        "field": "date",
+        "result": "CONFLICT_date",
+        "method": "synthetic CSV mismatch",
+        "status": "PASS"
+      },
+      {
+        "field": "site",
+        "result": "CONFLICT_site",
+        "method": "synthetic CSV mismatch",
+        "status": "PASS"
+      },
+      {
+        "field": "sku",
+        "result": "CONFLICT_sku",
+        "method": "synthetic CSV mismatch",
+        "status": "PASS"
+      },
+      {
+        "field": "direction",
+        "result": "CONFLICT_direction",
+        "method": "synthetic CSV mismatch",
+        "status": "PASS"
+      },
+      {
+        "field": "quantity",
+        "result": "CONFLICT_quantity",
+        "method": "synthetic CSV mismatch",
+        "status": "PASS"
+      }
+    ],
+    "unknown_status": {
+      "method": "injected query status",
+      "result": "UNKNOWN,HOLD,FAILED",
+      "status": "PASS"
+    },
+    "restored_flow_action_count": 56,
+    "original_flow_export": "NOT PROVIDED",
+    "production_erp": "NOT RUN"
+  },
+  "performance": {
+    "version": "3.0.0",
+    "trials": 3,
+    "scope": "same synthetic input, local SQLite; no people, network or ERP timing",
+    "samples": [
+      {
+        "source_rows": 10,
+        "new_rows": 7,
+        "before_seconds": 0.005010696,
+        "after_seconds": 0.00136234
+      },
+      {
+        "source_rows": 100,
+        "new_rows": 70,
+        "before_seconds": 0.170854381,
+        "after_seconds": 0.008799199
+      },
+      {
+        "source_rows": 1000,
+        "new_rows": 700,
+        "before_seconds": 12.601719381,
+        "after_seconds": 0.101018104
+      }
+    ]
+  }
+}

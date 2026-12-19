@@ -22,3 +22,8 @@ v3.0.1: evidence/v3.0.1 包含實際安裝拒絕紀錄、安全前置門禁 HOLD
 ## v3.0.2
 - windows-v3.0.2-verification.json：使用者完整 Windows 報告的欄位白名單摘要；不含本機路徑、執行識別碼、裝置容量或私人紀錄。20/20 為巢狀驗收項目計數，不是獨立個案數。
 - v3-portability-verification.json：開發端核心與使用者 Windows 驗收分列；歷史失敗根因未獨立確認。
+
+## v3.0.3
+- pad-acceptance.json：早期 Windows PAD 合成 ERP 實機畫面與稽核文字整理；非原始 PAD 匯出檔。交易 ID 及未知狀態為注入測試。
+- public/release/project-evidence.json：依既有量測及驗收證據產生的精簡資料。release-page-check.json 為 v3.0.2 當時的發布檢查快照；其中發布狀態非目前線上狀態。
+- 核心與原始驗收證據不因作品版本更新而改寫。

@@ -24,3 +24,8 @@
 
 ## v3.0.2
 - 報告收據統一 POSIX 分隔符，讀取時接受 Windows 分隔符並驗證範圍；子檢查失敗必須保留原因、紀錄與退出碼。SQLite 連線不得依賴 GC 關閉，文字檔明確指定 UTF-8。
+
+## v3.0.3 作品公開範圍
+- 根 VERSION 表示作品發布版；核心 Windows 既有驗收 v3.0.2，不回填為新版核心驗收。Cloudflare output directory 僅 public/release；舊 public 根頁與歷史頁保留於 GitHub。
+- README 專注專案、設計、證據與限制；操作手冊放 docs/，不公開對話、履歷、私人環境與日誌。
+- 作品頁與 README 由 benchmarks/render_release.py、render_readme.py 依同一來源產生，發布前必須通過 verify_release.py；不可用靜態測試冒充瀏覽器驗收。
