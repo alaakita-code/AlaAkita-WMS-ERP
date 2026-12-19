@@ -3,7 +3,7 @@ import argparse,datetime,json,re,shutil,subprocess,sys
 from pathlib import Path
 import browser_preflight as bp
 from report_paths import report_path
-ROOT=Path(__file__).resolve().parent
+ROOT=Path(__file__).resolve().parents[1]
 
 def main():
     p=argparse.ArgumentParser()
@@ -40,7 +40,7 @@ def main():
                 report['reason']=result['reason'];report['browser']='HOLD';return code
             report['browser']='READY'
         else:python=Path(sys.executable)
-        proc=subprocess.run([str(python),'-B','-X','utf8','verify_v3.py']+(['--quick'] if a.quick else []),
+        proc=subprocess.run([str(python),'-B','-X','utf8','scripts/verify_v3.py']+(['--quick'] if a.quick else []),
                             cwd=ROOT,stdout=subprocess.PIPE,stderr=subprocess.STDOUT,text=True,encoding='utf-8',errors='replace',timeout=1200)
         (out/'regression.log').write_text(proc.stdout,encoding='utf-8')
         inherited_path=report_path(ROOT,proc.stdout,'v3')

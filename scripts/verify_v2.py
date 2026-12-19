@@ -1,7 +1,7 @@
 """One command: local verification, benchmark, synthetic operator demo and browser gates."""
 import argparse,datetime as dt,json,os,re,shutil,subprocess,sys
 from pathlib import Path
-ROOT=Path(__file__).resolve().parent
+ROOT=Path(__file__).resolve().parents[1]
 def main():
     p=argparse.ArgumentParser();p.add_argument('--quick',action='store_true',help='subset of performance sizes, not full verification');a=p.parse_args()
     out=ROOT/'reports'/('verify-v2-'+dt.datetime.now(dt.timezone.utc).strftime('%Y%m%d-%H%M%S-%f'))

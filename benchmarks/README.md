@@ -7,7 +7,7 @@ python -B -m unittest discover -s benchmarks -p "test_*.py" -v
 python -B benchmarks/benchmark.py
 ```
 
-輸出本機獨立 `reports/benchmark-*/`，包含 JSON、CSV、合成輸入及預期判定。Windows 可使用 `Run-Benchmark.cmd`。Ctrl+C 停止。所有測試只在新建暫存 SQLite 帳本執行；不會呼叫正式 ERP、PAD 或網路。
+輸出本機獨立 `reports/benchmark-*/`，包含 JSON、CSV、合成輸入及預期判定。Windows 可使用 `scripts/Run.cmd benchmark`。Ctrl+C 停止。所有測試只在新建暫存 SQLite 帳本執行；不會呼叫正式 ERP、PAD 或網路。
 
 - 10、100、1,000 筆來源；歷史為來源筆數兩倍；70% READY、20% HISTORY_DUPLICATE、10% BATCH_DUPLICATE，固定排列及來源雜湊。合成比例是測試設計，非企業實際分布。
 - 比較不建立索引的逐列掃描參考實作與既有 pipeline.classify；兩者都需對照獨立生成標籤、佇列及所有欄位。每個尺寸各 5 次、相同資料、交錯順序；計時不含 oracle 比對。計算中位數，不據此推論人力。

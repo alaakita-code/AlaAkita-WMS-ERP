@@ -4,7 +4,7 @@
 
 ## 發布門禁
 
-- 以 `python -B verify_release.py`（Windows 同等入口 `Run-Release-Check.cmd`）驗收公開頁、證據、導覽、下載及三種視窗尺寸。
+- 以 `python -B scripts/verify_release.py`（Windows 同等入口 `scripts/Run.cmd release`）驗收公開頁、證據、導覽、下載及三種視窗尺寸。
 - README 與作品頁由同一份證據及頁面來源產生；同步檢查通過才更新 main。原始交易核心未變更時，不需要再次手動執行 PAD 或重跑整套交易驗收。
 - FAIL 或 HOLD 不發布；原始報告留本機 reports/。不得將歷史版本 PASS 當成新版驗收。
 

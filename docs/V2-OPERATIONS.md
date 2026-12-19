@@ -1,7 +1,7 @@
 # v2.0.0 操作、限制與停用
 
 ## 一次執行全部驗證
-Windows：解壓縮 → 執行根目錄 Run-Verify.cmd。Linux／既有 Python 環境：python -B verify_v2.py。
+Windows：解壓縮 → 在根目錄執行 scripts/Run.cmd verify-v2。Linux／既有 Python 環境：python -B scripts/verify_v2.py。
 需要 Python 3.10+、Node.js（既有 JavaScript 回歸）、64 MiB 可用空間。Playwright 與可啟動的 Chrome／Chromium／Edge 為選用瀏覽器驗收需求，不自動安裝任何軟體。既有 PAD、Excel、瀏覽器個人設定、正式 ERP 均不會被操作。
 預設完整 10／100／1,000 筆、各方法 3 次；凍結的舊實作在大樣本較慢。--quick 只跑 10／100 筆，不能冒充完整測試。報告存 reports/verify-v2-*/verification.json，細節另存該次輸出。0 表示本機必要驗證通過（瀏覽器可另列 HOLD），1 表示驗證失敗，2 表示必要環境不足／停止。請讀 JSON 狀態，不能只看退出碼。瀏覽器失敗會使整體失敗，缺少可用瀏覽器則標記 HOLD。
 報告包含臨時合成帳本證據；不要上傳整個 reports 目錄。Ctrl+C 停止。

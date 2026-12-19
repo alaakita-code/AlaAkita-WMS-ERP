@@ -19,7 +19,9 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - name: Repository layout and structural regression
+        run: python -B -m unittest discover -s tests -p 'test_*.py' -v
       - name: Preflight, repair if needed and full verification
-        run: python -B verify_v3_1.py
+        run: python -B scripts/verify_v3_1.py
       - name: Verify latest portfolio independently
-        run: python -B verify_release.py
+        run: python -B scripts/verify_release.py

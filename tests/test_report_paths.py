@@ -1,7 +1,7 @@
 """Contract: accept Windows/POSIX output, never accept traversal or ambiguous reports."""
 import sys,tempfile,unittest
 from pathlib import Path
-sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
+sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'scripts'))
 from report_paths import report_path
 class ReportPathsTest(unittest.TestCase):
     def setUp(self):

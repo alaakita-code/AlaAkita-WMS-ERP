@@ -6,6 +6,9 @@
 
 Python · Power Automate Desktop · Excel VBA · PowerShell · SQLite
 
+- [**GitHub｜原始碼與技術文件**](https://github.com/alaakita-code/AlaAkita-WMS-ERP?utm_source=chatgpt.com)
+- [**Cloudflare Pages｜線上作品展示**](https://alaakita-wms-erp.pages.dev/?utm_source=chatgpt.com)
+
 ## 設計重點
 
 規則驅動、人工覆核、可安全續跑
@@ -138,7 +141,5 @@ v3.0.0 本機合成復原示範。實際測試涵蓋程序強制退出、資源�
 適用於已定義業務規則、可核對來源及交易結果的資料交接練習。正式 ERP、企業權限、實際人工工時與正式上線成效未驗證。無可核對備份時不能保證設備故障後復原。
 
 [下載專案驗收與量測資料 JSON](public/release/project-evidence.json)
-
-[GitHub 原始碼與技術文件](https://github.com/alaakita-code/AlaAkita-WMS-ERP)
 
 WMS–ERP 交易自動化實驗 · v3.0.3 · AlaAkita

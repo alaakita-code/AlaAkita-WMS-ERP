@@ -42,6 +42,9 @@ class Release(unittest.TestCase):
         self.assertEqual(readme,render_readme(self.s))
         for x in ('99.20%','12.60 秒 → 0.10 秒','20/20','6/6','v3.0.3'):
             self.assertIn(x,readme)
+        for link in ('- [**GitHub｜原始碼與技術文件**](https://github.com/alaakita-code/AlaAkita-WMS-ERP?utm_source=chatgpt.com)', '- [**Cloudflare Pages｜線上作品展示**](https://alaakita-wms-erp.pages.dev/?utm_source=chatgpt.com)'):
+            self.assertEqual(readme.count(link), 1)
+            self.assertIn(link,readme.split('## 設計重點',1)[0])
         # An altered display number changes its deterministic README projection.
         self.assertNotEqual(readme,render_readme(self.s.replace('99.20%','98.00%')))
     def test_public_scope(self):

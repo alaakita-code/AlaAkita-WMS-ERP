@@ -1,7 +1,7 @@
 """Full local quality gate: inherited regression, mutation, recovery and generated report."""
 import argparse,datetime as dt,json,re,subprocess,sys,shutil
 from pathlib import Path
-ROOT=Path(__file__).resolve().parent
+ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT/'lab'));sys.path.insert(0,str(ROOT/'benchmarks'))
 import planning, job, dashboard_v3
 from report_paths import report_path
@@ -23,7 +23,7 @@ def main():
     try:
         if report['environment']['status']!='READY' or not shutil.which('node'):
             report['reason']='Python、Node 或資源門禁不足；不安裝、不執行重負載';return code
-        text,state=run('inherited-regression-and-benchmark',py+['verify_v2.py']+(['--quick'] if a.quick else []),defer_failure=True)
+        text,state=run('inherited-regression-and-benchmark',py+['scripts/verify_v2.py']+(['--quick'] if a.quick else []),defer_failure=True)
         inherited_path=report_path(ROOT,text,'v2')
         inherited=job.load(inherited_path)
         report['inherited']=inherited

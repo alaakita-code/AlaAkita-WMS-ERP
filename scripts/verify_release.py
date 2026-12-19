@@ -2,7 +2,7 @@
 import datetime,json,subprocess,sys
 from pathlib import Path
 import browser_preflight as bp
-ROOT=Path(__file__).resolve().parent
+ROOT=Path(__file__).resolve().parents[1]
 def main():
     out=ROOT/'reports'/('release-'+datetime.datetime.now(datetime.timezone.utc).strftime('%Y%m%d-%H%M%S-%f'));out.mkdir(parents=True)
     r={'scope':'release page only','status':'HOLD','checks':[]};code=2

@@ -1,6 +1,6 @@
 # 持續整合與發布驗收
 
-本機核心驗收：`python -B verify_v3_1.py`。作品頁獨立門禁：`python -B verify_release.py`。
+本機核心驗收：`python -B scripts/verify_v3_1.py`。作品頁獨立門禁：`python -B scripts/verify_release.py`。
 
 GitHub Actions 的 `.github/workflows/verify.yml` 為手動觸發工作流程：Windows／Linux 先進行完整核心驗收，再獨立驗收最新作品頁。未設定 push 自動觸發，避免非必要的重複驗證與額度使用。遠端 CI 以實際工作流程結果為準，不將樣板存在視為已通過。
 

@@ -1,5 +1,10 @@
 # v3.0.3 portfolio
 
+## v3.0.3 — repository layout
+
+- 操作入口移至 scripts/，歷史分析移至 docs/analysis/，文件入口集中於 docs/README.md。
+- README 加入原始碼與線上展示連結；公開頁面與驗收資料維持原版。
+
 - 整合流程、效能視覺化、故障復原與分版本驗收；補充 PAD 合成交易實機驗收摘要。
 - 發布僅包含 public/release，技術文件及歷史頁保留於 GitHub。
 - 發布頁測試涵蓋證據一致性、公開範圍、下載與三視窗瀏覽器驗收；交易核心與原始證據不變。

@@ -94,4 +94,11 @@ def render_readme(page):
     main=next(x for x in next(x for x in body.nodes() if x.tag=='body').nodes() if x.tag=='main')
     import re
     footer=next(x for x in next(x for x in body.nodes() if x.tag=='body').nodes() if x.tag=='footer')
-    return re.sub(r'\n{3,}','\n\n',markdown(main)).strip()+'\n\n'+footer.text()+'\n'
+    content=re.sub(r'\n{3,}','\n\n',markdown(main)).strip()
+    # README-only navigation: project facts remain the page's projection.
+    # A single entry pair replaces the redundant repository link at the end.
+    content=content.replace('\n\n[GitHub 原始碼與技術文件](https://github.com/alaakita-code/AlaAkita-WMS-ERP)', '', 1)
+    links='- [**GitHub｜原始碼與技術文件**](https://github.com/alaakita-code/AlaAkita-WMS-ERP?utm_source=chatgpt.com)\n- [**Cloudflare Pages｜線上作品展示**](https://alaakita-wms-erp.pages.dev/?utm_source=chatgpt.com)'
+    intro,sep,remaining=content.partition('\n\n## ')
+    assert sep, 'Missing project section'
+    return intro+'\n\n'+links+sep+remaining+'\n\n'+footer.text()+'\n'

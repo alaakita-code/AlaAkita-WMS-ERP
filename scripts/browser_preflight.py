@@ -2,7 +2,7 @@
 from __future__ import annotations
 import argparse, datetime, importlib.util, json, os, shutil, subprocess, sys
 from pathlib import Path
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT/'tests'))
 from browser_verify import candidates
 PIN = 'playwright==1.62.0'
@@ -63,7 +63,7 @@ def command(args,timeout,log):
 
 def check_runtime(python,out,tag):
     path=out/(tag+'.json')
-    run=command([str(python),'-B',str(ROOT/'browser_preflight.py'),'--probe'],75,path)
+    run=command([str(python),'-B',str(ROOT/'scripts/browser_preflight.py'),'--probe'],75,path)
     try:
         data=json.loads(path.read_text(encoding='utf-8'))
         if run['exit_code']==0 and data['status'] in ('READY','HOLD'):

@@ -1,7 +1,7 @@
 import sys,tempfile,unittest
 from pathlib import Path
 from unittest.mock import patch
-sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
+sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'scripts'))
 import browser_preflight as bp
 READY={'status':'READY','browser':'Chromium','attempts':[]}
 MISSING={'status':'HOLD','reason':'NO_LAUNCHABLE_BROWSER','attempts':[]}

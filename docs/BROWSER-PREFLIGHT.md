@@ -1,8 +1,8 @@
 # 環境預檢與瀏覽器修復（v3.0.1）
 
 ## 如何使用
-- Windows：雙擊 Run-Verify.cmd（Run-Verify-v3.cmd 同樣使用新版門禁；舊入口 Run-Verify-v3-legacy.cmd 僅供歷史重現）；Linux/macOS：python -B verify_v3_1.py。
-- 只有環境檢查與必要安裝：Run-Browser-Setup.cmd，或 python -B browser_preflight.py。
+- Windows：執行 scripts/Run.cmd verify（verify-v3-legacy 僅供歷史重現）；Linux/macOS：python -B scripts/verify_v3_1.py。
+- 只有環境檢查與必要安裝：scripts/Run.cmd browser-setup，或 python -B scripts/browser_preflight.py。
 - 預設先沿用能啟動的 Chrome、Chromium、Edge 或 Playwright 管理的 Chromium；無可用者才安裝。安裝需要能連線至官方下載來源、足夠空間與使用者寫入權限。無額外付費服務、API Key 或系統管理員操作。
 - --offline 完全禁止安裝；--retry-browser 僅在下載權限／網路已改善時授權重新嘗試。--core-only 僅完成非瀏覽器要求的核心回歸；舊版測試可能仍探測既有瀏覽器，但不下載、不宣稱瀏覽器驗收。
 - Python 3.10+、可正常啟動的 Node.js 為必要前置條件；本輪兩者已存在，不重裝。缺少時需先由設備管理者提供可信執行環境。完整驗收先檢查 RAM 與磁碟。安裝前保守預留 1 GiB 於專案及瀏覽器快取所在磁碟（非精確下載大小、非廠商規格）。
